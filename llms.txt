@@ -2,7 +2,7 @@
 > Jabbit is an iPhone logbook for the injections your prescriber has planned. Log each injection with its site, time and the amount you enter, keep track of vials, set reminders at the times you choose, and record your progress. Made by Bridger Apps, LLC.
 
 ## Key Features
-- Injection log with site history across 14 zones
+- Injection log with site history on a 12-zone body map
 - Vial log with amount left, worked out from the doses you log
 - Modelled level estimates from logged doses, up to now (an estimate, not a measurement)
 - Schedules you enter: daily, every other day, twice a week, 5 days on and 2 off, or custom
