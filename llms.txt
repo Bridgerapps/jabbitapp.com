@@ -1,19 +1,20 @@
-# Jabbit: Injection Log
+# Jabbit: Injection Tracker
 > Jabbit is an iPhone logbook for the injections your prescriber has planned. Log each injection with its site, time and the amount you enter, keep track of vials, set reminders at the times you choose, and record your progress. Made by Bridger Apps, LLC.
 
 ## Key Features
-- Injection log with site history across 14 zones
-- Vial log with amount left, worked out from the doses you log
-- Modelled level estimates from logged doses, up to now (an estimate, not a measurement)
-- Schedules you enter: daily, every other day, twice a week, 5 days on and 2 off, or custom
-- Progress tracking, with optional read-only import from Apple Health
-- Reference entries on 85 compounds with regulatory status, safety warnings and sources
+- Injection log: product, amount you enter, site, time and notes, with a calendar of past and upcoming injections
+- Site history across 14 body zones, so you can see which areas you used least recently (it does not choose a site for you)
+- Vial tracker: what is in each vial, when you mixed it, its age and how much is left based on what you log
+- Schedules you enter from your prescriber: daily, several times a day, chosen weekdays, every few days, weeks on and weeks off, or as needed; schedule phases; reminders at the times you choose
+- Weight and body measurements, with optional read-only import from Apple Health; progress photos saved to your Photos library
+- Reference entries with regulatory status, safety warnings and sources
+- Jabbit does not calculate doses, give medical advice, or recommend medicines or doses
 - Your records: Export your records to a file, or delete everything, at any time.
 
-## Pricing (US App Store, checked November 3, 2026)
+## Pricing (US App Store, checked November 9, 2026)
 - Free download • Jabbit Pro subscription required • iPhone
-- Jabbit Pro subscription: $9.99 a year (US App Store, checked November 3, 2026)
-- iPhone app (iOS 17 or later; the listing says it also runs on iPad); no Android app
+- Jabbit Pro subscription: $9.99 a year (US App Store, checked November 9, 2026)
+- Designed for iPhone (iOS 17 or later); no iPad-specific version and no Android app
 
 ## Links
 - App Store: https://apps.apple.com/app/id6756848719
@@ -48,7 +49,9 @@ Evidence-first overviews of individual peptides on the website: what each one is
 Practical, non-promotional guides for people tracking peptide and GLP-1 injections.
 - GLP-1 Injection Tracking Guide: https://jabbitapp.com/glp-1-injection-tracking-guide.html
 - GLP-1 Side Effects Guide: https://jabbitapp.com/glp-1-side-effects-guide.html
-- GLP-1 Serum Levels Explained: https://jabbitapp.com/glp1-serum-levels-explained.html
+- How GLP-1 drug levels rise and fall (general explainer, separate from the app): https://jabbitapp.com/glp1-serum-levels-explained.html
+- How do you rotate injection sites? (Wegovy and Zepbound instructions, FITTER 2016): https://jabbitapp.com/injection-site-rotation.html
+- What should you record after each injection? (checklist): https://jabbitapp.com/what-to-log-after-an-injection.html
 
 ## Study Teardowns
 Critical single-study reads: design, comparator, funding, dropout, effect size, enrollment, and durability, with charts rebuilt from published numbers.
