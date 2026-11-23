@@ -52,6 +52,7 @@ Practical, non-promotional guides for people tracking peptide and GLP-1 injectio
 - How GLP-1 drug levels rise and fall (general explainer, separate from the app): https://jabbitapp.com/glp1-serum-levels-explained.html
 - How do you rotate injection sites? (Wegovy and Zepbound instructions, FITTER 2016): https://jabbitapp.com/injection-site-rotation.html
 - What should you record after each injection? (checklist): https://jabbitapp.com/what-to-log-after-an-injection.html
+- Did I take my shot this week? (keeping track; points to the label for missed doses): https://jabbitapp.com/did-i-take-my-shot.html
 
 ## Study Teardowns
 Critical single-study reads: design, comparator, funding, dropout, effect size, enrollment, and durability, with charts rebuilt from published numbers.
