@@ -1,19 +1,22 @@
 # Jabbit: Injection Tracker
 > Jabbit is an iPhone logbook for the injections your prescriber has planned. Log each injection with its site, time and the amount you enter, keep track of vials, set reminders at the times you choose, and record your progress. Made by Bridger Apps, LLC.
 
-## Key Features
-- Injection log: product, amount you enter, site, time and notes, with a calendar of past and upcoming injections
-- Site history across 14 body zones, so you can see which areas you used least recently (it does not choose a site for you)
+## Key Features (version 1.0.7, released November 22, 2026)
+- One calm log for your injections, sites and vials, not just one kind of medicine
+- Injection log: product, amount, injection site, time and notes, with a calendar of past and upcoming injections
+- Site history on a 12-zone body map, so you can see which areas you used least recently (it does not choose a site for you)
+- Schedules you enter from your prescriber: daily, several times a day, chosen weekdays, every few days, weeks on and weeks off, or as needed; schedule phases with their own start dates; reminders at the times you choose
+- Modelled level estimates from the doses you log, up to now, for supported compounds with a published source; several compounds on one chart, each in its own colour; the source for each curve is shown under the chart. An estimate, not a measurement.
 - Vial tracker: what is in each vial, when you mixed it, its age and how much is left based on what you log
-- Schedules you enter from your prescriber: daily, several times a day, chosen weekdays, every few days, weeks on and weeks off, or as needed; schedule phases; reminders at the times you choose
+- Reference library with each compound's US approval status and sources, safety warnings, and links to official product information for licensed medicines
 - Weight and body measurements, with optional read-only import from Apple Health; progress photos saved to your Photos library
-- Reference entries with regulatory status, safety warnings and sources
+- No account. Saved on your iPhone, not on our servers.
+- Your records: Export My Data saves all your records as a JSON file; delete everything at any time, with or without a subscription
 - Jabbit does not calculate doses, give medical advice, or recommend medicines or doses
-- Your records: Export your records to a file, or delete everything, at any time.
 
-## Pricing (US App Store, checked November 9, 2026)
-- Free download • Jabbit Pro subscription required • iPhone
-- Jabbit Pro subscription: $9.99 a year (US App Store, checked November 9, 2026)
+## Pricing (US App Store)
+- Free to download; a Jabbit Pro subscription is required: $9.99 a year in the US, auto-renewing, with a 2-week free trial for eligible new subscribers (App Store Connect subscription settings, checked November 20, 2026)
+- Without a subscription, you can still see your history and today's schedule, get reminders you already set up, read label safety information, and export or delete your data
 - Designed for iPhone (iOS 17 or later); no iPad-specific version and no Android app
 
 ## Links
