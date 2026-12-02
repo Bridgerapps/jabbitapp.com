@@ -1,0 +1,529 @@
+{
+ "what": "Jabbit re-check of 9 US GLP-1 DailyMed labels for 6 research-page footnotes (follow-up to the 2026-10-20 scans; the 2026-10-20 JSONs are left unchanged)",
+ "checked": "2026-12-02 (America/New_York)",
+ "source": "DailyMed SPL XML services/v2/spls/<setid>.xml and history.json",
+ "labels": {
+  "zepbound": {
+   "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+   "version": "42",
+   "effective": "20261116",
+   "history_top": {
+    "spl_version": 42,
+    "published_date": "Nov 23, 2026"
+   },
+   "spl_xml_sha256": "643f3aab81a701ac521f5f3b7193e49a2050bb8cbc39f6bf7eaa0a9930111c1b"
+  },
+  "mounjaro": {
+   "setid": "d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+   "version": "41",
+   "effective": "20261116",
+   "history_top": {
+    "spl_version": 41,
+    "published_date": "Nov 23, 2026"
+   },
+   "spl_xml_sha256": "4686bdfb52c2948f5275fba9a73cd62addf635d4b68b4ee00176e5decf95b52f"
+  },
+  "trulicity": {
+   "setid": "463050bd-2b1c-40f5-b3c3-0a04bb433309",
+   "version": "63",
+   "effective": "20261117",
+   "history_top": {
+    "spl_version": 63,
+    "published_date": "Nov 23, 2026"
+   },
+   "spl_xml_sha256": "7e8fe33b8d85276ecf5ee8247ace426006f54176043426ed50e7856a4aa29c4a"
+  },
+  "wegovy": {
+   "setid": "ee06186f-2aa3-4990-a760-757579d8f77b",
+   "version": "19",
+   "effective": "20260618",
+   "history_top": {
+    "spl_version": 19,
+    "published_date": "Jun 30, 2026"
+   },
+   "spl_xml_sha256": "2f2c51a1fdf57a3a2459f340abfbe1e0283e5c8849d3a844db8c28ede302f6b3"
+  },
+  "ozempic": {
+   "setid": "adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+   "version": "20",
+   "effective": "20260601",
+   "history_top": {
+    "spl_version": 20,
+    "published_date": "Jun 10, 2026"
+   },
+   "spl_xml_sha256": "cc9ecba8cce6eec215db9a0db28ef3c1c63dce3ba746aaf3caa5c3e9cd956626"
+  },
+  "rybelsus": {
+   "setid": "27f15fac-7d98-4114-a2ec-92494a91da98",
+   "version": "14",
+   "effective": "20260130",
+   "history_top": {
+    "spl_version": 14,
+    "published_date": "Aug 19, 2026"
+   },
+   "spl_xml_sha256": "fb90194667fc6232e55fe714558f4978df41dd2226c199d41a7e2edf8a67e64e"
+  },
+  "saxenda": {
+   "setid": "3946d389-0926-4f77-a708-0acb8153b143",
+   "version": "22",
+   "effective": "20260225",
+   "history_top": {
+    "spl_version": 22,
+    "published_date": "Jun 15, 2026"
+   },
+   "spl_xml_sha256": "99c55f409d563b47a2e8a807a0f4c1d03ea1f5ecee335ea84fa20adafb9923de"
+  },
+  "victoza": {
+   "setid": "5a9ef4ea-c76a-4d34-a604-27c5b505f5a4",
+   "version": "31",
+   "effective": "20251014",
+   "history_top": {
+    "spl_version": 31,
+    "published_date": "Nov 17, 2025"
+   },
+   "spl_xml_sha256": "b14adc782ac8eaf1e871bdc936480c5d5d23ca1edc49306020c978d4fa5ee500"
+  },
+  "foundayo": {
+   "setid": "8ac446c5-feba-474f-a103-23facb9b5c62",
+   "version": "10",
+   "effective": "20260729",
+   "history_top": {
+    "spl_version": 10,
+    "published_date": "Aug 13, 2026"
+   },
+   "spl_xml_sha256": "0f6d208da0a1dc2bfc7d4f213902ab18ce947f022d1cb4ba2ea7653ba0eb8639"
+  }
+ },
+ "checks": {
+  "food_noise_ref15": {
+   "quotes": [
+    {
+     "label": "zepbound",
+     "quote": "The delay is largest after the first dose and this effect diminishes over time",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "The delay is largest after the first dose and this effect diminishes over time",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "The impact of tirzepatide on gastric emptying was greatest after a single dose of 5 mg and diminished after subsequent doses",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "The impact of tirzepatide on gastric emptying was greatest after a single dose of 5 mg and diminished after subsequent doses",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "for 4 weeks after initiation",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "for 4 weeks after initiation",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "for 4 weeks after each dose escalation",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "for 4 weeks after each dose escalation",
+     "found": true
+    },
+    {
+     "label": "foundayo",
+     "quote": "30 days",
+     "found": true
+    },
+    {
+     "label": "trulicity",
+     "quote": "largest after the first dose and diminishes with subsequent doses",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "The majority of nausea, vomiting, and/or diarrhea events occurred during dose escalation and decreased over time",
+     "found": true
+    },
+    {
+     "label": "wegovy",
+     "quote": "The effects are likely mediated by affecting appetite",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "The effects are likely mediated by affecting appetite",
+     "found": true
+    },
+    {
+     "label": "wegovy",
+     "quote": "half-life of WEGOVY of approximately 1 week",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "half-life of tirzepatide of approximately 5 days",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "approximately 5-6 days in patients with overweight or obesity",
+     "found": true
+    },
+    {
+     "label": "foundayo",
+     "quote": "approximately 29 to 49 hours",
+     "found": true
+    }
+   ],
+   "keyword_counts": {
+    "food noise": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "crav": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "gastric emptying fades": {
+     "zepbound": 1,
+     "mounjaro": 1,
+     "trulicity": 3,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    }
+   }
+  },
+  "microdosing_ref9": {
+   "quotes": [
+    {
+     "label": "zepbound",
+     "quote": "The 2.5 mg dosage is for treatment initiation and is not approved as a maintenance dosage",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "If patients do not tolerate a maintenance dosage, consider a lower maintenance dosage",
+     "found": true
+    },
+    {
+     "label": "rybelsus",
+     "quote": "3 mg orally once daily for 30 days (this dosage is not effective for glycemic control)",
+     "found": true
+    },
+    {
+     "label": "rybelsus",
+     "quote": "1.5 mg orally once daily for 30 days (this dosage is not effective for glycemic control)",
+     "found": true
+    },
+    {
+     "label": "victoza",
+     "quote": "is not effective for glycemic control in adults",
+     "found": true
+    },
+    {
+     "label": "saxenda",
+     "quote": "lower dosages are for titration only",
+     "found": true
+    },
+    {
+     "label": "saxenda",
+     "quote": "Discontinue SAXENDA if the patient cannot tolerate the 3 mg dosage",
+     "found": true
+    },
+    {
+     "label": "ozempic",
+     "quote": "to reduce the risk of gastrointestinal adverse reactions",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "If additional glycemic control is needed, increase the dosage in 2.5 mg increments",
+     "found": true
+    },
+    {
+     "label": "wegovy",
+     "quote": "either 2.4 mg (recommended) or 1.7 mg",
+     "found": true
+    },
+    {
+     "label": "wegovy",
+     "quote": "If 2 or more consecutive doses of WEGOVY injection are missed, reinitiate dosage escalation",
+     "found": true
+    },
+    {
+     "label": "ozempic",
+     "quote": "Do not set the dose by counting the number of clicks you hear",
+     "found": true
+    },
+    {
+     "label": "wegovy",
+     "quote": "You can only select 2.4 mg for each dose",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "Each pen contains 4 fixed doses",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "turn the dose knob all the way until it stops",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "contains additional volume to allow for device priming",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "after taking 4 weekly doses, even if there is medicine left in it",
+     "found": true
+    },
+    {
+     "label": "trulicity",
+     "quote": "recommended starting dosage is 0.75 mg",
+     "found": true
+    }
+   ],
+   "keyword_counts": {
+    "counting clicks": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 1,
+     "ozempic": 3,
+     "rybelsus": 0,
+     "saxenda": 1,
+     "victoza": 1,
+     "foundayo": 0
+    }
+   }
+  },
+  "bone_ref4": {
+   "quotes": [
+    {
+     "label": "wegovy",
+     "quote": "more fractures of the hip and pelvis were reported on WEGOVY than on placebo in female patients: 1% (24/2,448) vs.",
+     "found": true
+    }
+   ],
+   "keyword_counts": {
+    "fractur": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 5,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "bone mineral density": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "osteopor": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    }
+   }
+  },
+  "menopause_ref10": {
+   "quotes": [
+    {
+     "label": "zepbound",
+     "quote": "for 4 weeks after each dose escalation",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "for 4 weeks after each dose escalation",
+     "found": true
+    }
+   ],
+   "keyword_counts": {
+    "menopaus": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "hormone therapy": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "ethinyl estradiol (any spelling)": {
+     "zepbound": 2,
+     "mounjaro": 2,
+     "trulicity": 0,
+     "wegovy": 1,
+     "ozempic": 1,
+     "rybelsus": 1,
+     "saxenda": 4,
+     "victoza": 4,
+     "foundayo": 0
+    },
+    "progesterone": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 1,
+     "victoza": 0,
+     "foundayo": 0
+    }
+   }
+  },
+  "plateau_ref20": {
+   "quotes": [
+    {
+     "label": "wegovy",
+     "quote": "For patients who tolerate the 2.4 mg dosage for at least 4 weeks and additional weight reduction is clinically indicated, the dosage may be increased to a maximum dosage of 7.2 mg",
+     "found": true
+    },
+    {
+     "label": "wegovy",
+     "quote": "WEGOVY HD",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "Consider treatment response and tolerability when selecting the maintenance dosage",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "The recommended maintenance dosage is 5 mg, 10 mg, or 15 mg",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "The maximum dosage of ZEPBOUND for all indications is 15 mg",
+     "found": true
+    },
+    {
+     "label": "zepbound",
+     "quote": "for all indications is 2.5 mg",
+     "found": true
+    },
+    {
+     "label": "mounjaro",
+     "quote": "The maximum dosage of MOUNJARO is: 15 mg",
+     "found": true
+    },
+    {
+     "label": "saxenda",
+     "quote": "discontinue SAXENDA if the patient has not lost at least 4% of baseline body weight",
+     "found": true
+    }
+   ],
+   "keyword_counts": {
+    "plateau": {
+     "zepbound": 0,
+     "mounjaro": 0,
+     "trulicity": 0,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "switch from/to (any)": {
+     "zepbound": 6,
+     "mounjaro": 4,
+     "trulicity": 0,
+     "wegovy": 8,
+     "ozempic": 0,
+     "rybelsus": 5,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 4
+    }
+   }
+  },
+  "naion_ref23": {
+   "quotes": [],
+   "keyword_counts": {
+    "naion/ischemic optic neuropathy/optic nerve": {
+     "zepbound": 20,
+     "mounjaro": 20,
+     "trulicity": 20,
+     "wegovy": 0,
+     "ozempic": 0,
+     "rybelsus": 0,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 0
+    },
+    "changes in vision": {
+     "zepbound": 3,
+     "mounjaro": 3,
+     "trulicity": 3,
+     "wegovy": 2,
+     "ozempic": 3,
+     "rybelsus": 3,
+     "saxenda": 0,
+     "victoza": 0,
+     "foundayo": 3
+    }
+   }
+  }
+ }
+}
